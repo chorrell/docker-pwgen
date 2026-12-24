@@ -3,20 +3,6 @@
 A minimal Docker image wrapping [pwgen](https://linux.die.net/man/1/pwgen)
 (pinned to `~2.08`), based on Alpine.
 
-## Project Layout
-
-```text
-.
-├── Dockerfile              # Alpine + apk-installed pwgen
-├── docker-entrypoint.sh    # ENTRYPOINT script
-├── README.md
-├── .pre-commit-config.yaml
-├── .markdownlint.json
-└── .github/workflows/
-    ├── docker-publish.yml  # Build, test, push to Docker Hub + GHCR
-    └── shellcheck.yml      # Lints docker-entrypoint.sh
-```
-
 ## Build / Run Commands
 
 ```bash
