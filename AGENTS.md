@@ -32,6 +32,10 @@ docker run -i --rm pwgen -sync 25     # 25-char secure, symbol-free password
   workflow; GHCR uses `GITHUB_TOKEN`, so the `pwgen` package must grant this
   repo write access (Package settings → Manage Actions access).
 - `shellcheck.yml`: lints shell scripts on PRs (shared `shell-lint` workflow).
+- `dependabot-automerge.yml`: merges the monthly `tooling` PR from Dependabot
+  after the required checks pass, if every update is minor or patch. A
+  maintainer merges the base image PR (`monthly-batch`) by hand, because an
+  automatic merge does not start `docker-publish.yml`.
 
 ## Contributing
 
