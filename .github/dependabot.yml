@@ -1,7 +1,7 @@
 version: 2
 
-# GitHub Actions and pre-commit hooks arrive as one monthly PR, which
-# dependabot-automerge.yml merges when every update is minor or patch.
+# Dependabot opens one monthly PR for the GitHub Actions and pre-commit updates.
+# A maintainer merges this PR by hand.
 multi-ecosystem-groups:
   tooling:
     schedule:
