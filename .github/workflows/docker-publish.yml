@@ -10,12 +10,9 @@ on:
       - 'CODEOWNERS'
       - '.github/dependabot.yml'
 
+  # This trigger has no path filter. The Docker test is a required check, and a
+  # workflow that does not start never reports its check.
   pull_request:
-    paths-ignore:
-      - 'README.md'
-      - 'LICENSE'
-      - 'CODEOWNERS'
-      - '.github/dependabot.yml'
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
